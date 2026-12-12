@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Vivek Yadav
 
 <h3 align="center">
-&#x20; Junior DevOps Engineer | Cloud & Infrastructure Enthusiast 🇮🇳
+  Junior DevOps Engineer | Cloud & Infrastructure Enthusiast 🇮🇳
 </h3>
 
 <p align="center">
-&#x20; Learning, building, automating, and improving how applications are deployed and managed.
+  Learning, building, automating, and improving how applications are deployed and managed.
 </p>
 
-<img align="right" alt="DevOps" width="350" src="[https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif](https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif)" />
+<img align="right" alt="DevOps" width="350" src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif" />
 
 ---
 
@@ -20,8 +20,8 @@
 - 🏗️ Currently working on AWS infrastructure automation using Terraform.
 - 💼 Former Software Developer Intern at **Ethereum Infotech LLP**
 - 🌱 Continuously improving my knowledge of Linux, Cloud Computing, Automation and DevOps practices.
-- 📫 Email: [**vivekyadavatwork@gmail.com**](mailto\:vivekyadavatwork@gmail.com)
-- 🌐 Portfolio: [**vivekyadavonline.vercel.app**](https://vivekyadavonline.vercel.app/)
+- 📫 Email: **[vivekyadavatwork@gmail.com](mailto:vivekyadavatwork@gmail.com)**
+- 🌐 Portfolio: **[vivekyadavonline.vercel.app](https://vivekyadavonline.vercel.app/)**
 
 ---
 
@@ -30,41 +30,32 @@
 ### 🐧 Operating Systems & Scripting
 
 <p>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" width="45" alt="Linux"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg)" width="45" alt="Bash"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="45" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=linux,bash,python" alt="Linux Bash Python"/>
 </p>
 
 ### ☁️ Cloud & Infrastructure
 
 <p>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" width="55" alt="AWS"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg)" width="45" alt="Terraform"/>
+  <img src="https://skillicons.dev/icons?i=aws,terraform" alt="AWS Terraform"/>
 </p>
 
 ### 🚀 DevOps & CI/CD
 
 <p>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)" width="45" alt="Docker"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg)" width="45" alt="Jenkins"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg)" width="45" alt="Kubernetes"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="45" alt="Git"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="45" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=docker,jenkins,kubernetes,git,github" alt="Docker Jenkins Kubernetes Git GitHub"/>
 </p>
 
 ### 📊 Monitoring & Other Tools
 
 <p>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg)" width="45" alt="Prometheus"/>
-&#x20; <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg)" width="45" alt="Grafana"/>
-&#x20; <img src="[https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg](https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg)" width="45" alt="Postman"/>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,postman" alt="Prometheus Grafana Postman"/>
 </p>
 
 ---
 
 ## 🚀 DevOps Projects
 
-### 1. ☁️ Terraform AWS Infrastructure
+### ☁️ Terraform AWS Infrastructure
 
 **Terraform | AWS | Linux | Git | SSH**
 
@@ -76,7 +67,7 @@
 - Created EC2 instance, security group and SSH key pair.
 - Managed infrastructure using Terraform configuration files.
 
-### 2. 🐳 Sudoku DevOps Project
+### 🐳 Sudoku DevOps Project
 
 **Python | Flask | Docker | Jenkins | Kubernetes**
 
@@ -130,10 +121,20 @@
 
 ## 🤝 Connect With Me
 
-<p align="left">   <a href="[https://linkedin.com/in/vivekyadav18](https://linkedin.com/in/vivekyadav18)">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   </a>   <a href="[https://github.com/VivekYadavOnGit](https://github.com/VivekYadavOnGit)">     <img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub"/>   </a>   <a href="mailto\:vivekyadavatwork\@gmail.com">     <img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" alt="Email"/>   </a> </p>
+<p align="left">
+  <a href="https://linkedin.com/in/vivekyadav18" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/VivekYadavOnGit" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:vivekyadavatwork@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-&#x20; <i>Learning DevOps one command, one deployment, and one project at a time. 🚀</i>
+  <i>Learning DevOps one command, one deployment, and one project at a time. 🚀</i>
 </p>
