@@ -21,7 +21,7 @@
 - 💼 Former Software Developer Intern at **Ethereum Infotech LLP**
 - 🌱 Continuously improving my knowledge of Linux, Cloud Computing, Automation and DevOps practices.
 - 📫 Email: **[vivekyadavatwork@gmail.com](mailto:vivekyadavatwork@gmail.com)**
-- 🌐 Portfolio: **[vivekyadavonline.vercel.app](https://vivekyadavonline.vercel.app/)**
+- 🌐 Portfolio: **[https://vivek-devops.vercel.app/](https://vivek-devops.vercel.app/)**
 
 ---
 
@@ -92,7 +92,7 @@
 
 ### 💼 Personal Portfolio
 
-🔗 **Live:** [vivekyadavonline.vercel.app](https://vivekyadavonline.vercel.app/)
+🔗 **Live:** [https://vivek-devops.vercel.app/](https://vivek-devops.vercel.app/)
 
 - Personal portfolio showcasing my technical background and projects.
 
